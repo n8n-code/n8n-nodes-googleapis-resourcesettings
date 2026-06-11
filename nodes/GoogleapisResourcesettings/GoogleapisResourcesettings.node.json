@@ -1,0 +1,20 @@
+{
+  "node": "N8nDevGoogleapisResourcesettings",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Development"
+  ],
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-googleapis-resourcesettings"
+      }
+    ],
+    "credentialDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-googleapis-resourcesettings?tab=readme-ov-file#credentials"
+      }
+    ]
+  }
+}

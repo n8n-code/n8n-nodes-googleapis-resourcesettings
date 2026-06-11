@@ -1,0 +1,1 @@
+export { projectsDescription } from './projects';
